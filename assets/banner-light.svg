@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Khang Tran</title>
+  <desc id="d">Khang Tran, Machine Learning Engineer, Paris</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0284c7"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#dots)"/>
+  <g stroke="#0284c7" stroke-width="1.5" opacity="0.35"><line x1="800" y1="70" x2="900" y2="150"/><line x1="900" y1="150" x2="1010" y2="60"/><line x1="1010" y1="60" x2="1100" y2="140"/><line x1="1100" y1="140" x2="1160" y2="230"/><line x1="1160" y1="230" x2="1040" y2="235"/><line x1="1040" y1="235" x2="930" y2="255"/><line x1="930" y1="255" x2="840" y2="200"/><line x1="840" y1="200" x2="900" y2="150"/><line x1="900" y1="150" x2="980" y2="130"/><line x1="980" y1="130" x2="1010" y2="60"/><line x1="980" y1="130" x2="1100" y2="140"/><line x1="980" y1="130" x2="1040" y2="235"/><line x1="1100" y1="140" x2="1110" y2="50"/><line x1="1010" y1="60" x2="1110" y2="50"/><line x1="840" y1="200" x2="800" y2="70"/></g><g opacity="0.85"><circle cx="800" cy="70" r="8" fill="#0369a1"/><circle cx="900" cy="150" r="5" fill="#6d28d9"/><circle cx="1010" cy="60" r="5" fill="#0369a1"/><circle cx="1100" cy="140" r="8" fill="#6d28d9"/><circle cx="1160" cy="230" r="5" fill="#0369a1"/><circle cx="1040" cy="235" r="5" fill="#6d28d9"/><circle cx="930" cy="255" r="8" fill="#0369a1"/><circle cx="840" cy="200" r="5" fill="#6d28d9"/><circle cx="980" cy="130" r="5" fill="#0369a1"/><circle cx="1110" cy="50" r="8" fill="#6d28d9"/></g>
+  <text x="72" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#0f172a">Khang Tran</text>
+  <rect x="74" y="172" width="120" height="5" rx="2.5" fill="url(#rule)"/>
+  <text x="72" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="500" fill="#334155">Machine Learning Engineer | Paris</text>
+</svg>
