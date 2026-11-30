@@ -15,7 +15,12 @@
   <a href="mailto:khangtm99@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email"/></a>
 </p>
 
-I build computer vision and LLM systems, from research at DXOMARK and the University of Amsterdam to AI tools at Vitex. I live in Paris and finished an Erasmus Mundus MSc in colour and spectral imaging in September 2026. Open to Machine Learning and Research Engineer roles.
+I love research in computer vision, and I also like turning models into products that companies use.
+
+- **Research, across many parts of vision.** How light and the physics of images can guide vision models (my MSc thesis), image quality for camera tests (a DXOMARK paper), image compression, and when image generators copy their training images. My coursework adds colour science, 3D vision, hyperspectral imaging and eye tracking.
+- **Products for companies.** An AI assistant for event planners and a reader for handwritten medical forms at Vitex, a face-recognition serving prototype at Viettel, and face-based attendance at Pionero.
+
+I live in Paris and finished an Erasmus Mundus MSc in colour and spectral imaging in September 2026. Open to Machine Learning and Research Engineer roles.
 
 **Best Student Paper Award (co-author), IS&T Electronic Imaging 2026. Erasmus Mundus scholarship, ranked 1st of 198. Led PlanZ's AI backend, hundreds of requests a day.**
 
@@ -58,7 +63,7 @@ I build computer vision and LLM systems, from research at DXOMARK and the Univer
 
 Also: [TextMAE](https://github.com/tmkhang1999/TextMAE-Image-Compression), compressing images by sending only the important patches and a one-sentence caption (mentored by Dr. Thang Nguyen, FPT Software AI Center).
 
-### Engineering
+### Products for companies
 
 <p align="center">
   <a href="https://github.com/tmkhang1999/Event-Planning-Multi-Agents"><img src="assets/planz-agents.svg" alt="Animated sketch of the three PlanZ agents: the Event Suggester classifies a request and suggests options, the Event Planner checks the budget, writes the schedule and sums up the event, and the Event Database classifies a question, writes and runs SQL, and answers in words" width="90%"/></a>
