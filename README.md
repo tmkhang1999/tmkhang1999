@@ -61,7 +61,7 @@ Also: [TextMAE](https://github.com/tmkhang1999/TextMAE-Image-Compression), compr
 ### Engineering
 
 <p align="center">
-  <a href="https://tmkhang1999.github.io/projects.html"><img src="https://tmkhang1999.github.io/images/projects/planz-workflow.svg" alt="Workflow of an event-planning assistant: a user question goes to a router agent, which picks supplier-document search (RAG with Qdrant), text-to-SQL on event data, or a planner, and returns an answer; LangSmith traces watch every step" width="90%"/></a>
+  <a href="https://github.com/tmkhang1999/Event-Planning-Multi-Agents"><img src="assets/planz-agents.svg" alt="Animated sketch of the three PlanZ agents: the Event Suggester classifies a request and suggests options, the Event Planner checks the budget, writes the schedule and sums up the event, and the Event Database classifies a question, writes and runs SQL, and answers in words" width="90%"/></a>
 </p>
 
 - **PlanZ, Vitex Software (2023 to 2025).** Event agencies need quick answers they can trust. I led the AI backend (LangGraph, RAG, text-to-SQL), which handled hundreds of requests a day, and cut failed agent runs from about 15% to **about 5%**.
