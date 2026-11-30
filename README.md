@@ -15,12 +15,13 @@
   <a href="mailto:khangtm99@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email"/></a>
 </p>
 
-I love research in computer vision, and I also like turning models into products that companies use.
+I like computer vision research, and I also build AI products for companies.
 
-- **Research, across many parts of vision.** How light and the physics of images can guide vision models (my MSc thesis), image quality for camera tests (a DXOMARK paper), image compression, and when image generators copy their training images. My coursework adds colour science, 3D vision, hyperspectral imaging and eye tracking.
-- **Products for companies.** An AI assistant for event planners and a reader for handwritten medical forms at Vitex, a face-recognition serving prototype at Viettel, and face-based attendance at Pionero.
+In research, I like problems where the physics of images can help a model. For my MSc thesis, I trained a model on photo pairs so that its estimate of surface brightness stays steadier when the light changes. I have also scored portrait noise and texture at DXOMARK, worked on image compression, and studied when image generators copy their training images. My course projects covered colour science, 3D vision, hyperspectral imaging and eye tracking.
 
-I live in Paris and finished an Erasmus Mundus MSc in colour and spectral imaging in September 2026. Open to Machine Learning and Research Engineer roles.
+In industry, I built AI tools that people use at work. At Vitex, I led the AI backend of an assistant for event planners and built a reader for handwritten medical forms. Before that, I prototyped face-recognition serving at Viettel and, in a 7-person team, built face-recognition attendance at Pionero.
+
+I live in Paris and finished an Erasmus Mundus MSc in colour and spectral imaging in September 2026. I am open to Machine Learning and Research Engineer roles.
 
 **Best Student Paper Award (co-author), IS&T Electronic Imaging 2026. Erasmus Mundus scholarship, ranked 1st of 198. Led PlanZ's AI backend, hundreds of requests a day.**
 
