@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
   <title id="t">Khang Tran</title>
-  <desc id="d">Khang Tran, Machine Learning Engineer, Paris</desc>
+  <desc id="d">Khang Tran, Computer vision and AI systems</desc>
   <rect width="1200" height="300" rx="14" fill="#242321"/>
   <g stroke="#5A5550" stroke-width="1.5" fill="none"><line x1="800" y1="70" x2="900" y2="150"/><line x1="900" y1="150" x2="1010" y2="60"/><line x1="1010" y1="60" x2="1100" y2="140"/><line x1="1100" y1="140" x2="1160" y2="230"/><line x1="1160" y1="230" x2="1040" y2="235"/><line x1="1040" y1="235" x2="930" y2="255"/><line x1="930" y1="255" x2="840" y2="200"/><line x1="840" y1="200" x2="900" y2="150"/><line x1="900" y1="150" x2="980" y2="130"/><line x1="980" y1="130" x2="1010" y2="60"/><line x1="980" y1="130" x2="1100" y2="140"/><line x1="980" y1="130" x2="1040" y2="235"/><line x1="1100" y1="140" x2="1110" y2="50"/><line x1="1010" y1="60" x2="1110" y2="50"/><line x1="840" y1="200" x2="800" y2="70"/></g>
   <g stroke="#F7F3ED" stroke-width="1.5">
@@ -18,5 +18,5 @@
   <text x="72" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#F7F3ED">Khang Tran</text>
   <rect x="77" y="175" width="120" height="8" rx="4" fill="#11100F"/>
   <rect x="74" y="172" width="120" height="8" rx="4" fill="#F8B79B" stroke="#F7F3ED" stroke-width="1.5"/>
-  <text x="72" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="500" fill="#BDB5AC">Machine Learning Engineer | Paris</text>
+  <text x="72" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="500" fill="#BDB5AC">Computer vision · AI systems</text>
 </svg>
