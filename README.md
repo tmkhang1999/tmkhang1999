@@ -1,4 +1,4 @@
-<!-- Banner is self-hosted in assets/ (no external render service). Colours match the portfolio. -->
+<!-- Banner and figures are self-hosted in assets/ (no external render service). Warm palette shared with the portfolio; assets/figures/ rebuilds the PlanAsk animation. -->
 <p align="center">
   <a href="https://tmkhang1999.github.io">
     <picture>
@@ -9,17 +9,17 @@
 </p>
 
 <p align="center">
-  <a href="https://tmkhang1999.github.io"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio"/></a>
-  <a href="https://tmkhang1999.github.io/research.html"><img src="https://img.shields.io/badge/Research-0f172a?style=for-the-badge&logo=googlescholar&logoColor=38bdf8" alt="Research"/></a>
-  <a href="https://www.linkedin.com/in/khangtm99/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logoColor=38bdf8" alt="LinkedIn"/></a>
-  <a href="mailto:khangtm99@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email"/></a>
+  <a href="https://tmkhang1999.github.io"><img src="https://img.shields.io/badge/Portfolio-292724?style=for-the-badge&logo=googlechrome&logoColor=F8B79B" alt="Portfolio"/></a>
+  <a href="https://tmkhang1999.github.io/research.html"><img src="https://img.shields.io/badge/Research-292724?style=for-the-badge&logo=googlescholar&logoColor=F8B79B" alt="Research"/></a>
+  <a href="https://www.linkedin.com/in/khangtm99/"><img src="https://img.shields.io/badge/LinkedIn-292724?style=for-the-badge&logoColor=F8B79B" alt="LinkedIn"/></a>
+  <a href="mailto:khangtm99@gmail.com"><img src="https://img.shields.io/badge/Email-292724?style=for-the-badge&logo=gmail&logoColor=F8B79B" alt="Email"/></a>
 </p>
 
 I like computer vision research, and I also build AI products for companies.
 
 In research, I like problems where the physics of images can help a model. For my MSc thesis, I trained a model on photo pairs so that its estimate of surface brightness stays steadier when the light changes. I have also scored portrait noise and texture at DXOMARK, worked on image compression, and studied when image generators copy their training images. My course projects covered colour science, 3D vision, hyperspectral imaging and eye tracking.
 
-In industry, I built AI tools that people use at work. At Vitex, I led the AI backend of an assistant for event planners and built a reader for handwritten medical forms. Before that, I prototyped face-recognition serving at Viettel and, in a 7-person team, built face-recognition attendance at Pionero.
+In industry, I built AI tools that people use at work. At Vitex, I led the AI backend of an assistant for event planners, later rebuilt its chat as PlanAsk, and built a reader for handwritten medical forms. Before that, I prototyped face-recognition serving at Viettel and, in a 7-person team, built face-recognition attendance at Pionero.
 
 I live in Paris and finished an Erasmus Mundus MSc in colour and spectral imaging in September 2026. I am open to Machine Learning and Research Engineer roles.
 
@@ -67,10 +67,15 @@ Also: [TextMAE](https://github.com/tmkhang1999/TextMAE-Image-Compression), compr
 ### Products for companies
 
 <p align="center">
-  <a href="https://github.com/tmkhang1999/Event-Planning-Multi-Agents"><img src="assets/planz-agents.svg" alt="Animated sketch of the three PlanZ agents: the Event Suggester classifies a request and suggests options, the Event Planner checks the budget, writes the schedule and sums up the event, and the Event Database classifies a question, writes and runs SQL, and answers in words" width="90%"/></a>
+  <a href="https://github.com/tmkhang1999/PlanAsk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/planask-chat-dark.svg">
+      <img src="assets/planask-chat.svg" alt="Animated sketch of how PlanAsk answers a chat message: code finds the names and dates it points to, one model call picks a query spec, its own SQL, a question back or a plain reply, code builds or guards the SQL, runs it on views of this event, checks the rows, and the answer is written" width="90%"/>
+    </picture>
+  </a>
 </p>
 
-- **PlanZ, Vitex Software (2023 to 2025).** Event agencies need quick answers they can trust. I led the AI backend (LangGraph, RAG, text-to-SQL), which handled hundreds of requests a day, and cut failed agent runs from about 15% to **about 5%**.
+- **[PlanAsk](https://github.com/tmkhang1999/PlanAsk), the AI backend of PlanZ, Vitex Software (2023 to 2026).** Event teams ask about tasks and budgets in shorthand Vietnamese and English. I led the production backend (V1), which handled hundreds of requests a day. In V2, code grounds names and dates, builds and guards the SQL and checks the rows, so right answers rose from 20% to **89%** on 250 development messages, at about 0.001 USD each. [Write-up](https://tmkhang1999.github.io/posts/text-to-sql-lessons/).
 - **Medical-form OCR, Vitex Software (2025).** Handwritten Japanese vaccination forms were typed in by hand. I fine-tuned Qwen3-VL-8B with LoRA and built a self-hosted pipeline around it (vLLM, RabbitMQ, Redis), which reads about **2,000 images an hour** into 14 fields.
 - **[CV-JD Matching](https://github.com/tmkhang1999/CV-JD-Matching), Vitex Software (2025).** A tool that ranks CVs with meaning-based search and rule checks. HR used it to shortlist the **top 10** candidates per role.
 - **Model serving, Viettel High Tech (2023).** I prototyped face-recognition serving with NVIDIA Triton and Kubernetes, and dynamic batching handled **about 3x** more work in internal tests.
@@ -92,5 +97,5 @@ More on the [Projects page](https://tmkhang1999.github.io/projects.html).
   <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM"/>
   <img src="https://img.shields.io/badge/NVIDIA_Triton-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA Triton"/>
   <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"/>
-  <img src="https://img.shields.io/badge/LoRA_fine--tuning-0f172a?style=flat-square" alt="LoRA fine-tuning"/>
+  <img src="https://img.shields.io/badge/LoRA_fine--tuning-292724?style=flat-square" alt="LoRA fine-tuning"/>
 </p>
