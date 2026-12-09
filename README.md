@@ -1,4 +1,4 @@
-### Hi, I'm Minh Khang Tran
+### Hi, I'm Minh Khang Tran 👋
 
 I'm a Machine Learning Engineer in Paris. I do computer vision research, and I build AI tools that people use at work.
 
@@ -6,23 +6,23 @@ I'm a Machine Learning Engineer in Paris. I do computer vision research, and I b
 
 ---
 
-#### What I like
+#### 🎨 What I like
 
 - **Images and how they are made.** Problems where the physics of light and colour can help a model: surface brightness, image quality, compression.
 - **Tools that people actually use.** Taking a model out of a notebook and into a product, then fixing it until it answers correctly.
 
-#### What I have done
+#### 🛠️ What I have done
 
 - **Study.** BSc in Computer Science at SUNY Oswego (Summa Cum Laude). Erasmus Mundus MSc in colour and spectral imaging across Norway, France, Finland and the Netherlands, on a scholarship ranked 1st of 198. Finished in September 2026.
 - **Research.** MSc thesis at the University of Amsterdam with 3DUniversum, on keeping surface brightness steady when the light changes. At DXOMARK, I co-authored a paper on portrait quality scores that won the Best Student Paper Award at IS&T Electronic Imaging 2026.
 - **Products.** At Vitex, I led the AI backend of PlanZ, an assistant for event planners, and later rebuilt its chat as PlanAsk. Before that, I worked on model serving at Viettel and face-recognition attendance at Pionero.
 
-#### What I am doing now
+#### 🔭 What I am doing now
 
 - Writing up a study with Khoi Tran on when image generators copy their training images.
 - Looking for a Machine Learning or Research Engineer role.
 
-#### What comes next
+#### 🧭 What comes next
 
 A role where I can keep doing both: research on how images work, and products built on it.
 
