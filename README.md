@@ -1,35 +1,25 @@
-## Hi, I'm Minh Khang Tran 👋
+### Hi there 👋
 
-I work on **computer vision and AI systems**: understanding images, then making models useful in real workflows.
+I'm **Minh Khang Tran**. I work on **computer vision and AI systems**, from understanding images to making models useful in real workflows.
 
 [Portfolio](https://tmkhang1999.github.io/) · [Research](https://tmkhang1999.github.io/research.html) · [Projects](https://tmkhang1999.github.io/projects.html) · [LinkedIn](https://www.linkedin.com/in/khangtm99/) · [Email](mailto:khangtm99@gmail.com)
 
 ---
 
-### What I work on
+### 🧠 About Me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://tmkhang1999.github.io/research.html"><img src="https://tmkhang1999.github.io/images/research/ciai-thumb.jpg" alt="Computer vision research on image colour and appearance" width="100%"></a><br>
-      <strong>Computer vision</strong><br>
-      Image enhancement, pattern recognition, OCR, detection and vision-language models. My MSc thesis started with shadow removal and led to intrinsic image decomposition and new ways to test it.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://tmkhang1999.github.io/projects.html#planz"><img src="https://tmkhang1999.github.io/images/projects/planz.jpg" alt="PlanZ event-planning product interface" width="100%"></a><br>
-      <strong>AI systems</strong><br>
-      I built PlanZ's production AI backend, then worked on PlanAsk and a reader for handwritten medical forms. I like designing workflows, evaluating answers and tracing failures.
-    </td>
-  </tr>
-</table>
+I graduated from the **Erasmus Mundus MSc in Computational Colour and Spectral Imaging (COSI)**. Before that, I studied **Computer Science at SUNY Oswego**, graduating *Summa Cum Laude*.
 
-**Education:** Erasmus Mundus MSc in Computational Colour and Spectral Imaging (COSI) · BSc in Computer Science, SUNY Oswego (*Summa Cum Laude*).
+My work has two connected sides:
 
-I'm interested in **Machine Learning Engineer and Research Engineer roles** that bring vision research into useful systems.
+- **Computer vision:** I enjoy image enhancement, pattern recognition, OCR, detection and vision-language models. My MSc thesis began with a question about removing shadows without changing a surface's colour; it led me to intrinsic image decomposition and new ways to test it.
+- **AI systems:** I built PlanZ's production AI backend, then worked on PlanAsk and a reader for handwritten medical forms. I like designing the workflow around a model, evaluating answers and tracing failures.
+
+I'm interested in **Machine Learning Engineer and Research Engineer roles** where I can keep learning and bring vision research into useful systems.
 
 ---
 
-### Tools I use
+### ⚙️ Tech Stack
 
 **Languages**
 
