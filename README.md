@@ -1,21 +1,23 @@
+<a href="https://tmkhang1999.github.io/"><img src="assets/cosmic-banner.svg" alt="Minh Khang Tran, computer vision research and AI systems. A night sky with a route joining seven stars: SUNY Oswego 2019, Pionero 2021, Viettel 2023, Vitex 2023, COSI MSc 2024, DXOMARK 2025 and the CIAI thesis 2026." width="100%"></a>
+
 ### Hi there 👋
 
-I'm **Minh Khang Tran**. I work on **computer vision and AI systems**, from understanding images to making models useful in real workflows.
+I build computer vision models and the AI systems around them, from research papers to tools that run with real users.
 
 [Portfolio](https://tmkhang1999.github.io/) · [Research](https://tmkhang1999.github.io/research.html) · [Projects](https://tmkhang1999.github.io/projects.html) · [LinkedIn](https://www.linkedin.com/in/khangtm99/) · [Email](mailto:khangtm99@gmail.com)
 
 ---
 
-### 🧠 About Me
+### 🚀 What I have built
 
-I graduated from the **Erasmus Mundus MSc in Computational Colour and Spectral Imaging (COSI)**. Before that, I studied **Computer Science at SUNY Oswego**, graduating *Summa Cum Laude*.
+- **LLM agents.** A chat assistant that turns plain questions into database queries. It runs in production with real users and answered 80% of a new test event correctly. [PlanAsk](https://github.com/tmkhang1999/PlanAsk)
+- **OCR and vision-language models.** A system that reads handwritten medical forms: about 2,000 forms an hour, with at least 92% of fields correct.
+- **Computer vision research.** Co-authored an image-quality paper that won Best Student Paper at IS&T Electronic Imaging 2026. My MSc thesis, [CIAI](https://tmkhang1999.github.io/CIAI/), trains a model to keep surface brightness steady when the light changes (39% less change in a matched test).
+- **Model serving.** Face-recognition serving with Triton and Kubernetes, about 3x more work per machine in internal tests.
 
-My work has two connected sides:
+### 🧭 Now
 
-- **Computer vision:** I enjoy image enhancement, pattern recognition, OCR, detection and vision-language models. My MSc thesis began with a question about removing shadows without changing a surface's colour; it led me to intrinsic image decomposition and new ways to test it.
-- **AI systems:** I built PlanZ's production AI backend, then worked on PlanAsk and a reader for handwritten medical forms. I like designing the workflow around a model, evaluating answers and tracing failures.
-
-I'm interested in **Machine Learning Engineer and Research Engineer roles** where I can keep learning and bring vision research into useful systems.
+I finished the Erasmus Mundus MSc in colour and spectral imaging (COSI) in 2026, after a BSc in Computer Science at SUNY Oswego (Summa Cum Laude). I am now studying when image generators copy their training images, and I am open to **Machine Learning Engineer and Research Engineer roles**, based in Paris.
 
 ---
 
