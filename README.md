@@ -1,45 +1,48 @@
-<a href="https://tmkhang1999.github.io/"><img src="assets/cosmic-banner.svg" alt="Minh Khang Tran, computer vision research and AI systems. A night sky with a route joining seven stars: SUNY Oswego 2019, Pionero 2021, Viettel 2023, Vitex 2023, COSI MSc 2024, DXOMARK 2025 and the CIAI thesis 2026." width="100%"></a>
+<a href="https://tmkhang1999.github.io/"><img src="assets/cosmic-banner.svg" width="100%" alt="Khang Tran, computer vision research and AI engineering. My path from SUNY Oswego through Pionero, Viettel, Vitex, COSI and DXOMARK to my CIAI thesis."></a>
 
-### Hi there 👋
+I study how lighting affects photographs and build AI tools for people who work with documents and databases. I'm open to Machine Learning and Research Engineer roles and open to relocation.
 
-I build computer vision models and the AI systems around them, from research papers to tools that run with real users.
+[Portfolio](https://tmkhang1999.github.io/) &middot; [CV (PDF)](https://tmkhang1999.github.io/Khang-Tran-CV.pdf) &middot; [Research](https://tmkhang1999.github.io/research.html) &middot; [LinkedIn](https://www.linkedin.com/in/khangtm99/) &middot; [Email](mailto:khangtm99@gmail.com)
 
-[Portfolio](https://tmkhang1999.github.io/) · [Research](https://tmkhang1999.github.io/research.html) · [Projects](https://tmkhang1999.github.io/projects.html) · [LinkedIn](https://www.linkedin.com/in/khangtm99/) · [Email](mailto:khangtm99@gmail.com)
+### Selected work
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://tmkhang1999.github.io/planask/"><img src="assets/planask-poster.jpg" width="100%" alt="Watch the PlanAsk demo. Only half the event budget is spent, but prizes are over budget."></a>
+<p><strong>PlanAsk</strong> &middot; AI engineering</p>
+<p>I built the PlanZ assistant for event teams. It answers questions in Vietnamese or English using read-only SQL.</p>
+<a href="https://tmkhang1999.github.io/planask/">Demo</a> &middot; <a href="https://github.com/tmkhang1999/PlanAsk">Code</a> &middot; <a href="https://tmkhang1999.github.io/posts/text-to-sql-lessons/">Write-up</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://tmkhang1999.github.io/CIAI/"><img src="assets/ciai-thumb.jpg" width="100%" alt="The estimated surface on the left and the original photo on the right."></a>
+<p><strong>CIAI</strong> &middot; MSc thesis</p>
+<p>I trained a model on paired photos under different lights. Estimated surface brightness varied <strong>39% less</strong> in a matched test.</p>
+<a href="https://tmkhang1999.github.io/CIAI/">Results</a> &middot; <a href="https://github.com/tmkhang1999/CIAI">Code</a> &middot; <a href="https://urn.fi/urn:nbn:fi:uef-20261748">Thesis</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://library.imaging.org/ei/articles/38/12/GENAI-179"><img src="assets/deqa-thumb.jpg" width="100%" alt="Two portraits from Figure 1 of our paper showing a trade-off between noise and texture."></a>
+<p><strong>DXOMARK</strong> &middot; Image quality</p>
+<p>I fine-tuned DeQA-Score to rate noise and texture separately. Our paper won <strong>Best Student Paper</strong> at Electronic Imaging 2026.</p>
+<a href="https://library.imaging.org/ei/articles/38/12/GENAI-179">Paper</a> &middot; <a href="https://tmkhang1999.github.io/images/research/ei2026-award.jpg">Award</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://tmkhang1999.github.io/projects.html#ocr"><img src="assets/field-review.svg" width="100%" alt="A sample form with one field flagged for human review."></a>
+<p><strong>Medical OCR</strong> &middot; Document AI</p>
+<p>My pipeline reads about <strong>2,000 handwritten forms an hour</strong> with at least 92% field accuracy. Uncertain entries go to a reviewer.</p>
+<a href="https://tmkhang1999.github.io/projects.html#ocr">Workflow</a> &middot; <a href="https://tmkhang1999.github.io/about.html#document-ai">My role</a>
+</td>
+</tr>
+</table>
 
-### 🚀 What I have built
+**Current research** &middot; [When do image generators copy their training images?](https://tmkhang1999.github.io/research.html#cfm)
 
-- **LLM agents.** A chat assistant that turns plain questions into database queries. It runs in production with real users and answered 80% of a new test event correctly. [PlanAsk](https://github.com/tmkhang1999/PlanAsk)
-- **OCR and vision-language models.** A system that reads handwritten medical forms: about 2,000 forms an hour, with at least 92% of fields correct.
-- **Computer vision research.** Co-authored an image-quality paper that won Best Student Paper at IS&T Electronic Imaging 2026. My MSc thesis, [CIAI](https://tmkhang1999.github.io/CIAI/), trains a model to keep surface brightness steady when the light changes (39% less change in a matched test).
-- **Model serving.** Face-recognition serving with Triton and Kubernetes, about 3x more work per machine in internal tests.
+**Tools I use** &middot; Python, SQL, PyTorch, OpenCV, vLLM, FastAPI, LangGraph, Docker and Triton.
 
-### 🧭 Now
+### After hours
 
-I finished the Erasmus Mundus MSc in colour and spectral imaging (COSI) in 2026, after a BSc in Computer Science at SUNY Oswego (Summa Cum Laude). I am now studying when image generators copy their training images, and I am open to **Machine Learning Engineer and Research Engineer roles**, based in Paris.
+<a href="https://tmkhang1999.github.io/#off-duty"><img src="assets/after-hours.svg" width="100%" alt="Dogs, basketball, cooking, astronomy, photography, the gym, League of Legends, learning AI and cats."></a>
 
----
-
-### ⚙️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-292724?style=flat&logo=python)
-![SQL](https://img.shields.io/badge/SQL-292724?style=flat)
-![Java](https://img.shields.io/badge/Java-292724?style=flat&logo=openjdk)
-
-**Vision and ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-292724?style=flat&logo=pytorch)
-![OpenCV](https://img.shields.io/badge/OpenCV-292724?style=flat&logo=opencv)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-292724?style=flat&logo=tensorflow)
-
-**AI systems**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-292724?style=flat&logo=fastapi)
-![LangGraph](https://img.shields.io/badge/LangGraph-292724?style=flat)
-![Qdrant](https://img.shields.io/badge/Qdrant-292724?style=flat)
-![LangSmith](https://img.shields.io/badge/LangSmith-292724?style=flat)
-![Docker](https://img.shields.io/badge/Docker-292724?style=flat&logo=docker)
-![AWS](https://img.shields.io/badge/AWS-292724?style=flat&logo=amazonaws)
+Basketball has helped me make friends everywhere I have lived. I also [bake cheesecake](https://tmkhang1999.github.io/about.html#beyond), [take photos](https://tmkhang1999.github.io/gallery.html) and play League of Legends.
