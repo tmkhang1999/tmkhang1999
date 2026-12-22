@@ -1,4 +1,4 @@
-<a href="https://tmkhang1999.github.io/"><picture><source media="(max-width: 720px)" srcset="assets/compact.svg"><img src="assets/cosmic-banner.svg" width="100%" alt="Khang Tran · Computer vision research and AI engineering"></picture></a>
+<a href="https://tmkhang1999.github.io/"><picture><source media="(max-width: 720px)" srcset="assets/compact.svg"><img src="assets/research-orbit.svg" width="100%" alt="Khang Tran · Computer vision research and AI engineering"></picture></a>
 
 I study how **vision models** preserve colour and fine detail, and when image generators copy training images. I also build **AI agents** for event planners and **OCR** for handwritten records.
 
