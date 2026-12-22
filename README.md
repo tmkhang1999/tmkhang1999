@@ -1,26 +1,28 @@
 <a href="https://tmkhang1999.github.io/"><img src="assets/cosmic-banner.svg" width="100%" alt="Khang Tran. Computer vision research and AI engineering. Recent work at Vitex and during my Erasmus Mundus MSc."></a>
 
-I build AI agents and OCR tools, and study how cameras capture colour and detail.
+I study **computer vision and generative AI**. I’m testing when image generators copy training photos to fill in missing details.
 
-Looking for ML/AI engineering or research roles. **Open to relocate.**
+I also build AI agents that help event teams track spending and OCR tools that save staff from retyping records.
+
+Looking for research and ML/AI engineering roles. **Open to relocate.**
 
 [Portfolio](https://tmkhang1999.github.io/) &middot; [CV](https://tmkhang1999.github.io/Khang-Tran-CV.pdf) &middot; [LinkedIn](https://www.linkedin.com/in/khangtm99/) &middot; [Email](mailto:khangtm99@gmail.com)
 
-### Engineering
-
-**[Multi-agent systems](https://github.com/tmkhang1999/PlanAsk)** &middot; I led AI development for PlanZ, using LangGraph and RAG to help event planners build schedules and find suppliers. Fixes based on staff feedback and traces cut the estimated failure rate **from 15% to 5%**.
-
-[PlanAsk demo](https://tmkhang1999.github.io/planask/) &middot; [How I tested the SQL agent](https://tmkhang1999.github.io/posts/text-to-sql-lessons/)
-
-**[Medical OCR](https://tmkhang1999.github.io/projects.html#ocr)** &middot; My pipeline reads about **2,000 handwritten forms an hour** with at least **92% field accuracy**. It flags uncertain entries for review.
-
 ### Research
 
-**[Portrait quality at DXOMARK](https://library.imaging.org/ei/articles/38/12/GENAI-179)** &middot; Our work won **Best Student Paper** at Electronic Imaging 2026. I trained a model to score noise and skin texture separately.
+**[Lighting and surface colour](https://tmkhang1999.github.io/CIAI/)** · How do you brighten a room without turning a black lamp grey? For my MSc with 3DUniversum, I developed CIAI, a way to train models to separate light from surface colour. [Compare the two edits](https://tmkhang1999.github.io/images/research/ciai-enhance.jpg).
 
-**[Surface colour under changing light](https://tmkhang1999.github.io/CIAI/)** &middot; In a matched test, my thesis model’s surface brightness estimates varied **39% less** across lighting conditions.
+**[Portrait quality](https://library.imaging.org/ei/articles/38/12/GENAI-179)** · Camera teams need to see how much skin texture they lose when removing noise. I trained a model to measure both separately at DXOMARK in 2025. That work became my first paper, published at Electronic Imaging in 2026.
 
-[More research](https://tmkhang1999.github.io/research.html) &middot; [Current work on memorisation in image generators](https://tmkhang1999.github.io/research.html#cfm)
+[Current work on image memorisation](https://tmkhang1999.github.io/research.html#cfm) · [All research](https://tmkhang1999.github.io/research.html)
+
+### Engineering
+
+**[Multi-agent systems and RAG](https://tmkhang1999.github.io/projects.html#planz)** · I led AI development for PlanZ, an event planning app. Its SQL agent helps teams check budgets in English and Vietnamese. On 120 simulated messages, LLM reviewers graded **80%** of replies correct. With gpt-6-luna, the median reply took **5.6 s** at an estimated **$1.04** in model tokens per 1,000 messages.
+
+[PlanAsk demo](https://tmkhang1999.github.io/planask/) · [Code](https://github.com/tmkhang1999/PlanAsk) · [Where the agent failed](https://tmkhang1999.github.io/posts/text-to-sql-lessons/)
+
+**[Medical OCR](https://tmkhang1999.github.io/projects.html#ocr)** · Staff used to retype vaccination records. My pipeline reads about **2,000 handwritten forms an hour** with at least **92% field accuracy** and flags uncertain entries for review.
 
 ---
 

@@ -12,7 +12,7 @@ FONT = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
 MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
 
 # Facts match the portfolio Experience page; edit there first.
-STOPS = [("Vitex", "2023-25"), ("COSI MSc", "2024-26"), ("EI paper award", "2026"),
+STOPS = [("Vitex", "2023-25"), ("COSI MSc", "2024-26"), ("First paper", "2026"),
          ("CIAI thesis", "2026"), ("PlanAsk release", "2026")]
 # Sky panel occupies the right part of the banner.
 X0, X1, Y0, Y1 = 644, 1150, 44, 356
@@ -67,7 +67,7 @@ def build():
     o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" role="img" font-family="%s">' % (W, H, W, FONT),
          '<title>Khang Tran: computer vision research and AI systems</title>',
          '<desc>My recent work at Vitex and during the Erasmus Mundus COSI MSc. '
-         'In 2026 our paper won an award at Electronic Imaging, I defended my CIAI thesis and released PlanAsk.</desc>',
+         'In 2026 I co-authored my first paper, defended my CIAI thesis and released PlanAsk.</desc>',
          '<style>',
          '.tw{animation:tw 1.4s ease-in-out}',
          '@keyframes tw{50%{opacity:.85}}',
