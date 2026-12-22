@@ -1,6 +1,6 @@
 <a href="https://tmkhang1999.github.io/"><img src="assets/cosmic-banner.svg" width="100%" alt="Khang Tran, computer vision research and AI engineering. My path from SUNY Oswego through Pionero, Viettel, Vitex, COSI and DXOMARK to my CIAI thesis."></a>
 
-I study how lighting affects photographs and build AI tools for people who work with documents and databases. I'm open to Machine Learning and Research Engineer roles and open to relocation.
+I study how lighting affects photographs and build AI tools for people who work with documents and databases. I'm looking for Machine Learning Engineer or Research Engineer roles. **Open to relocate.**
 
 [Portfolio](https://tmkhang1999.github.io/) &middot; [CV (PDF)](https://tmkhang1999.github.io/Khang-Tran-CV.pdf) &middot; [Research](https://tmkhang1999.github.io/research.html) &middot; [LinkedIn](https://www.linkedin.com/in/khangtm99/) &middot; [Email](mailto:khangtm99@gmail.com)
 
