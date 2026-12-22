@@ -2,7 +2,7 @@
 
 I study **computer vision and generative AI**. I’m testing when image generators copy training photos to fill in missing details.
 
-I also build AI agents that help event teams track spending and OCR tools that save staff from retyping records.
+I also build agents that help teams plan events and query project data and OCR tools that save staff from retyping records.
 
 Looking for research and ML/AI engineering roles. **Open to relocate.**
 
@@ -10,7 +10,7 @@ Looking for research and ML/AI engineering roles. **Open to relocate.**
 
 ### Research
 
-**[Lighting and surface colour](https://tmkhang1999.github.io/CIAI/)** · How do you brighten a room without turning a black lamp grey? For my MSc with 3DUniversum, I developed CIAI, a way to train models to separate light from surface colour. [Compare the two edits](https://tmkhang1999.github.io/images/research/ciai-enhance.jpg).
+**[Lighting and surface colour](https://tmkhang1999.github.io/CIAI/)** · Real estate editors need to lift shadows while preserving the colours of furniture. For my MSc with 3DUniversum, I developed CIAI, a way to train models to separate light from surface colour. [Compare the room photos](https://tmkhang1999.github.io/index.html#ciai).
 
 **[Portrait quality](https://library.imaging.org/ei/articles/38/12/GENAI-179)** · Camera teams need to see how much skin texture they lose when removing noise. I trained a model to measure both separately at DXOMARK in 2025. That work became my first paper, published at Electronic Imaging in 2026.
 
@@ -18,7 +18,7 @@ Looking for research and ML/AI engineering roles. **Open to relocate.**
 
 ### Engineering
 
-**[Multi-agent systems and RAG](https://tmkhang1999.github.io/projects.html#planz)** · I led AI development for PlanZ, an event planning app. Its SQL agent helps teams check budgets in English and Vietnamese. On 120 simulated messages, LLM reviewers graded **80%** of replies correct. With gpt-6-luna, the median reply took **5.6 s** at an estimated **$1.04** in model tokens per 1,000 messages.
+**[Multi-agent planning and text-to-SQL](https://tmkhang1999.github.io/projects.html#planz)** · I led AI development for PlanZ. LangGraph agents build schedules and budgets, and RAG helps planners find suppliers. PlanAsk checks read-only SQL to answer questions about tasks and spending in English and Vietnamese. On 120 simulated messages, LLM reviewers graded **80%** of replies correct. With gpt-6-luna, the median reply took **5.6 s** at an estimated **$1.04** in model tokens per 1,000 messages.
 
 [PlanAsk demo](https://tmkhang1999.github.io/planask/) · [Code](https://github.com/tmkhang1999/PlanAsk) · [Where the agent failed](https://tmkhang1999.github.io/posts/text-to-sql-lessons/)
 
