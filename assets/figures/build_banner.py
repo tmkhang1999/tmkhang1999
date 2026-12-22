@@ -12,11 +12,11 @@ FONT = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
 MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
 
 # Facts match the portfolio Experience page; edit there first.
-STOPS = [("SUNY Oswego", "2019"), ("Pionero", "2021"), ("Viettel", "2023"), ("Vitex", "2023"),
-         ("COSI MSc", "2024"), ("DXOMARK", "2025"), ("CIAI thesis", "2026")]
+STOPS = [("Vitex", "2023-25"), ("COSI MSc", "2024-26"), ("EI paper award", "2026"),
+         ("CIAI thesis", "2026"), ("PlanAsk release", "2026")]
 # Sky panel occupies the right part of the banner.
 X0, X1, Y0, Y1 = 644, 1150, 44, 356
-PTS = [(0.04, 0.92), (0.18, 0.78), (0.34, 0.68), (0.50, 0.56), (0.64, 0.42), (0.80, 0.30), (0.93, 0.10)]
+PTS = [(0.04, 0.92), (0.32, 0.72), (0.55, 0.53), (0.76, 0.33), (0.93, 0.10)]
 
 
 def rng(seed):
@@ -66,8 +66,8 @@ def build():
         reach.append(reach[-1] + v)
     o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" role="img" font-family="%s">' % (W, H, W, FONT),
          '<title>Khang Tran: computer vision research and AI systems</title>',
-         '<desc>A night sky with a gold route joining seven stars, one per step of the career path: '
-         'SUNY Oswego 2019, Pionero 2021, Viettel 2023, Vitex 2023, COSI MSc 2024, DXOMARK 2025 and the CIAI thesis 2026.</desc>',
+         '<desc>My recent work at Vitex and during the Erasmus Mundus COSI MSc. '
+         'In 2026 our paper won an award at Electronic Imaging, I defended my CIAI thesis and released PlanAsk.</desc>',
          '<style>',
          '.tw{animation:tw 4s ease-in-out infinite}',
          '@keyframes tw{0%,100%{opacity:.85}50%{opacity:.2}}',

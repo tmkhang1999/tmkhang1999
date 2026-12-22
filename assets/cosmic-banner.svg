@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 386" width="1200" role="img" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title>Khang Tran: computer vision research and AI systems</title>
-<desc>A night sky with a gold route joining seven stars, one per step of the career path: SUNY Oswego 2019, Pionero 2021, Viettel 2023, Vitex 2023, COSI MSc 2024, DXOMARK 2025 and the CIAI thesis 2026.</desc>
+<desc>My recent work at Vitex and during the Erasmus Mundus COSI MSc. In 2026 our paper won an award at Electronic Imaging, I defended my CIAI thesis and released PlanAsk.</desc>
 <style>
 .tw{animation:tw 4s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:.85}50%{opacity:.2}}
-.route{stroke-dasharray:554;stroke-dashoffset:554;animation:draw 1.4s linear .1s forwards}
+.route{stroke-dasharray:536;stroke-dashoffset:536;animation:draw 1.4s linear .1s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 .stop{opacity:.82;animation:fade .3s ease-out forwards}
 @keyframes fade{to{opacity:1}}
@@ -202,36 +202,28 @@
 <text x="62" y="219" font-size="29" font-weight="600" fill="#C6B9FF">&amp; AI engineering</text>
 <text x="62" y="282" font-size="22" fill="#CECBE4">Erasmus Mundus MSc in colour</text>
 <text x="62" y="312" font-size="22" fill="#CECBE4">and spectral imaging</text>
-<path d="M664.2 331.0 Q723.7 325.2 735.1 287.4 Q799.6 287.8 816.0 256.2 Q880.5 253.4 897.0 218.7 Q956.4 212.9 967.8 175.0 Q1032.3 172.3 1048.8 137.6 Q1105.7 122.4 1114.6 75.2" fill="none" stroke="#FCF8F1" stroke-width="1.1" opacity="0.25" stroke-dasharray="3 7"/>
-<path class="route" d="M664.2 331.0 Q723.7 325.2 735.1 287.4 Q799.6 287.8 816.0 256.2 Q880.5 253.4 897.0 218.7 Q956.4 212.9 967.8 175.0 Q1032.3 172.3 1048.8 137.6 Q1105.7 122.4 1114.6 75.2" fill="none" stroke="#FFDB91" stroke-width="3" stroke-linecap="round"/>
+<path d="M664.2 331.0 Q759.1 315.8 805.9 268.6 Q888.1 255.0 922.3 209.4 Q999.4 194.2 1028.6 147.0 Q1095.6 127.1 1114.6 75.2" fill="none" stroke="#FCF8F1" stroke-width="1.1" opacity="0.25" stroke-dasharray="3 7"/>
+<path class="route" d="M664.2 331.0 Q759.1 315.8 805.9 268.6 Q888.1 255.0 922.3 209.4 Q999.4 194.2 1028.6 147.0 Q1095.6 127.1 1114.6 75.2" fill="none" stroke="#FFDB91" stroke-width="3" stroke-linecap="round"/>
 <g class="stop" style="animation-delay:0.10s">
 <circle cx="664.2" cy="331.0" r="6" fill="#FCF8F1" stroke="#19182B" stroke-width="2"/>
-<text x="648.2" y="317.0" text-anchor="end" fill="#FCF8F1"><tspan font-size="21" font-weight="600">SUNY Oswego</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2019</tspan></text>
+<text x="648.2" y="317.0" text-anchor="end" fill="#FCF8F1"><tspan font-size="21" font-weight="600">Vitex</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2023-25</tspan></text>
 </g>
-<g class="stop" style="animation-delay:0.32s">
-<circle cx="735.1" cy="287.4" r="6" fill="#FCF8F1" stroke="#19182B" stroke-width="2"/>
-<text x="719.1" y="273.4" text-anchor="end" fill="#FCF8F1"><tspan font-size="21" font-weight="600">Pionero</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2021</tspan></text>
+<g class="stop" style="animation-delay:0.51s">
+<circle cx="805.9" cy="268.6" r="6" fill="#FCF8F1" stroke="#19182B" stroke-width="2"/>
+<text x="789.9" y="254.6" text-anchor="end" fill="#FCF8F1"><tspan font-size="21" font-weight="600">COSI MSc</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2024-26</tspan></text>
 </g>
-<g class="stop" style="animation-delay:0.56s">
-<circle cx="816.0" cy="256.2" r="6" fill="#FCF8F1" stroke="#19182B" stroke-width="2"/>
-<text x="800.0" y="242.2" text-anchor="end" fill="#FCF8F1"><tspan font-size="21" font-weight="600">Viettel</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2023</tspan></text>
+<g class="stop" style="animation-delay:0.86s">
+<circle cx="922.3" cy="209.4" r="6" fill="#FCF8F1" stroke="#19182B" stroke-width="2"/>
+<text x="906.3" y="195.4" text-anchor="end" fill="#FCF8F1"><tspan font-size="21" font-weight="600">EI paper award</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2026</tspan></text>
 </g>
-<g class="stop" style="animation-delay:0.79s">
-<circle cx="897.0" cy="218.7" r="6" fill="#FCF8F1" stroke="#19182B" stroke-width="2"/>
-<text x="881.0" y="204.7" text-anchor="end" fill="#FCF8F1"><tspan font-size="21" font-weight="600">Vitex</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2023</tspan></text>
-</g>
-<g class="stop" style="animation-delay:1.02s">
-<circle cx="967.8" cy="175.0" r="6" fill="#FCF8F1" stroke="#19182B" stroke-width="2"/>
-<text x="951.8" y="161.0" text-anchor="end" fill="#FCF8F1"><tspan font-size="21" font-weight="600">COSI MSc</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2024</tspan></text>
-</g>
-<g class="stop" style="animation-delay:1.26s">
-<circle cx="1048.8" cy="137.6" r="6" fill="#FCF8F1" stroke="#19182B" stroke-width="2"/>
-<text x="1032.8" y="123.6" text-anchor="end" fill="#FCF8F1"><tspan font-size="21" font-weight="600">DXOMARK</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2025</tspan></text>
+<g class="stop" style="animation-delay:1.19s">
+<circle cx="1028.6" cy="147.0" r="6" fill="#FCF8F1" stroke="#19182B" stroke-width="2"/>
+<text x="1012.6" y="133.0" text-anchor="end" fill="#FCF8F1"><tspan font-size="21" font-weight="600">CIAI thesis</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2026</tspan></text>
 </g>
 <g class="stop" style="animation-delay:1.50s">
 <circle cx="1114.6" cy="75.2" r="26" fill="#FFDB91" opacity="0.14"/>
 <circle cx="1114.6" cy="75.2" r="16" fill="#FFDB91" opacity="0.22"/>
 <circle cx="1114.6" cy="75.2" r="9" fill="#FFDB91" stroke="#19182B" stroke-width="2"/>
-<text x="1080.6" y="61.2" text-anchor="end" fill="#FCF8F1"><tspan font-size="23" font-weight="600">CIAI thesis</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2026</tspan></text>
+<text x="1080.6" y="61.2" text-anchor="end" fill="#FCF8F1"><tspan font-size="23" font-weight="600">PlanAsk release</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2026</tspan></text>
 </g>
 </svg>

@@ -1,48 +1,27 @@
-<a href="https://tmkhang1999.github.io/"><img src="assets/cosmic-banner.svg" width="100%" alt="Khang Tran, computer vision research and AI engineering. My path from SUNY Oswego through Pionero, Viettel, Vitex, COSI and DXOMARK to my CIAI thesis."></a>
+<a href="https://tmkhang1999.github.io/"><img src="assets/cosmic-banner.svg" width="100%" alt="Khang Tran. Computer vision research and AI engineering. Recent work at Vitex and during my Erasmus Mundus MSc."></a>
 
-I study how lighting affects photographs and build AI tools for people who work with documents and databases. I'm looking for Machine Learning Engineer or Research Engineer roles. **Open to relocate.**
+I build multi-agent systems and OCR tools. My research focuses on image quality and colour. I am looking for ML/AI engineering or research roles. **Open to relocate.**
 
-[Portfolio](https://tmkhang1999.github.io/) &middot; [CV (PDF)](https://tmkhang1999.github.io/Khang-Tran-CV.pdf) &middot; [Research](https://tmkhang1999.github.io/research.html) &middot; [LinkedIn](https://www.linkedin.com/in/khangtm99/) &middot; [Email](mailto:khangtm99@gmail.com)
+[Portfolio](https://tmkhang1999.github.io/) &middot; [CV](https://tmkhang1999.github.io/Khang-Tran-CV.pdf) &middot; [LinkedIn](https://www.linkedin.com/in/khangtm99/) &middot; [Email](mailto:khangtm99@gmail.com)
 
-### Selected work
+### Engineering
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://tmkhang1999.github.io/planask/"><img src="assets/planask-poster.jpg" width="100%" alt="Watch the PlanAsk demo. Only half the event budget is spent, but prizes are over budget."></a>
-<p><strong>PlanAsk</strong> &middot; AI engineering</p>
-<p>I built the PlanZ assistant for event teams. It answers questions in Vietnamese or English using read-only SQL.</p>
-<a href="https://tmkhang1999.github.io/planask/">Demo</a> &middot; <a href="https://github.com/tmkhang1999/PlanAsk">Code</a> &middot; <a href="https://tmkhang1999.github.io/posts/text-to-sql-lessons/">Write-up</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://tmkhang1999.github.io/CIAI/"><img src="assets/ciai-thumb.jpg" width="100%" alt="The estimated surface on the left and the original photo on the right."></a>
-<p><strong>CIAI</strong> &middot; MSc thesis</p>
-<p>I trained a model on paired photos under different lights. Estimated surface brightness varied <strong>39% less</strong> in a matched test.</p>
-<a href="https://tmkhang1999.github.io/CIAI/">Results</a> &middot; <a href="https://github.com/tmkhang1999/CIAI">Code</a> &middot; <a href="https://urn.fi/urn:nbn:fi:uef-20261748">Thesis</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://library.imaging.org/ei/articles/38/12/GENAI-179"><img src="assets/deqa-thumb.jpg" width="100%" alt="Two portraits from Figure 1 of our paper showing a trade-off between noise and texture."></a>
-<p><strong>DXOMARK</strong> &middot; Image quality</p>
-<p>I fine-tuned DeQA-Score to rate noise and texture separately. Our paper won <strong>Best Student Paper</strong> at Electronic Imaging 2026.</p>
-<a href="https://library.imaging.org/ei/articles/38/12/GENAI-179">Paper</a> &middot; <a href="https://tmkhang1999.github.io/images/research/ei2026-award.jpg">Award</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://tmkhang1999.github.io/projects.html#ocr"><img src="assets/field-review.svg" width="100%" alt="A sample form with one field flagged for human review."></a>
-<p><strong>Medical OCR</strong> &middot; Document AI</p>
-<p>My pipeline reads about <strong>2,000 handwritten forms an hour</strong> with at least 92% field accuracy. Uncertain entries go to a reviewer.</p>
-<a href="https://tmkhang1999.github.io/projects.html#ocr">Workflow</a> &middot; <a href="https://tmkhang1999.github.io/about.html#document-ai">My role</a>
-</td>
-</tr>
-</table>
+**[Multi-agent systems](https://github.com/tmkhang1999/PlanAsk)** &middot; At Vitex, I led development of the AI backend for PlanZ, an event planning app. I used LangGraph and RAG to help teams build schedules, find suppliers and check budgets. Production traces and staff feedback guided fixes that brought the estimated failure rate down from **15% to 5%**.
 
-**Current research** &middot; [When do image generators copy their training images?](https://tmkhang1999.github.io/research.html#cfm)
+[PlanAsk demo](https://tmkhang1999.github.io/planask/) &middot; [How I tested the SQL agent](https://tmkhang1999.github.io/posts/text-to-sql-lessons/)
 
-**Tools I use** &middot; Python, SQL, PyTorch, OpenCV, vLLM, FastAPI, LangGraph, Docker and Triton.
+**[Medical OCR](https://tmkhang1999.github.io/projects.html#ocr)** &middot; I fine-tuned a vision-language model to read handwritten Japanese vaccination forms. The pipeline processes about **2,000 forms an hour** with at least **92% field accuracy**.
 
-### After hours
+### Research
 
-<a href="https://tmkhang1999.github.io/#off-duty"><img src="assets/after-hours.svg" width="100%" alt="Dogs, basketball, cooking, astronomy, photography, the gym, League of Legends, learning AI and cats."></a>
+**[Portrait quality at DXOMARK](https://library.imaging.org/ei/articles/38/12/GENAI-179)** &middot; I fine-tuned a vision model to score noise and skin texture separately. Our paper won **Best Student Paper** at Electronic Imaging 2026.
 
-Basketball has helped me make friends everywhere I have lived. I also [bake cheesecake](https://tmkhang1999.github.io/about.html#beyond), [take photos](https://tmkhang1999.github.io/gallery.html) and play League of Legends.
+**[Surface colour under changing light](https://tmkhang1999.github.io/CIAI/)** &middot; For my MSc thesis, I trained a model on paired photographs. Its surface brightness estimates varied **39% less** in a matched test.
+
+[More research](https://tmkhang1999.github.io/research.html) &middot; [Current work on memorisation in image generators](https://tmkhang1999.github.io/research.html#cfm)
+
+---
+
+<a href="https://tmkhang1999.github.io/#off-duty"><img src="assets/after-hours.svg" width="390" alt="After hours. Dogs, basketball, cooking, astronomy, photography, the gym, League of Legends, learning AI and cats."></a>
+
+Basketball is how I make friends when I move. I also [bake cheesecake](https://tmkhang1999.github.io/about.html#beyond), [take photos](https://tmkhang1999.github.io/gallery.html) and play League of Legends.
