@@ -69,8 +69,8 @@ def build():
          '<desc>My recent work at Vitex and during the Erasmus Mundus COSI MSc. '
          'In 2026 our paper won an award at Electronic Imaging, I defended my CIAI thesis and released PlanAsk.</desc>',
          '<style>',
-         '.tw{animation:tw 4s ease-in-out infinite}',
-         '@keyframes tw{0%,100%{opacity:.85}50%{opacity:.2}}',
+         '.tw{animation:tw 1.4s ease-in-out}',
+         '@keyframes tw{50%{opacity:.85}}',
          '.route{stroke-dasharray:%d;stroke-dashoffset:%d;animation:draw %.1fs linear .1s forwards}' % (L + 2, L + 2, DRAW_S),
          '@keyframes draw{to{stroke-dashoffset:0}}',
          '.stop{opacity:.82;animation:fade .3s ease-out forwards}',
@@ -81,7 +81,7 @@ def build():
     rnd = rng(11)
     for i in range(170):
         x, y, r, op = rnd() * W, rnd() * H, rnd() * 1.4 + 0.3, 0.2 + rnd() * 0.5
-        cls = ' class="tw" style="animation-delay:%.1fs"' % (rnd() * 4) if i % 7 == 0 else ""
+        cls = ' class="tw" style="animation-delay:%.1fs"' % (rnd() * .6) if i % 7 == 0 else ""
         o.append('<circle cx="%.1f" cy="%.1f" r="%.2f" fill="%s" opacity="%.2f"%s/>' % (x, y, r, INK if i % 11 else GOLD, op, cls))
     o += rings(1100, 300, 26, 6, 1.3) + planet(1100, 300, 30, LAV)
     o += rings(700, 375, 20, 5, 2.1) + planet(700, 375, 22, ROSE)
