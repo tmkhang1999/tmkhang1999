@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 386" width="1200" role="img" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title>Khang Tran: computer vision research and AI systems</title>
-<desc>My recent work at Vitex and during the Erasmus Mundus COSI MSc. In 2026 I co-authored my first paper, defended my CIAI thesis and released PlanAsk.</desc>
+<desc>My recent work at Vitex and during the Erasmus Mundus COSI MSc. In 2026 I co-authored my first paper, defended my CIAI thesis and studied image memorisation.</desc>
 <style>
 .tw{animation:tw 1.4s ease-in-out}
 @keyframes tw{50%{opacity:.85}}
@@ -224,6 +224,6 @@
 <circle cx="1114.6" cy="75.2" r="26" fill="#FFDB91" opacity="0.14"/>
 <circle cx="1114.6" cy="75.2" r="16" fill="#FFDB91" opacity="0.22"/>
 <circle cx="1114.6" cy="75.2" r="9" fill="#FFDB91" stroke="#19182B" stroke-width="2"/>
-<text x="1080.6" y="61.2" text-anchor="end" fill="#FCF8F1"><tspan font-size="23" font-weight="600">PlanAsk release</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">2026</tspan></text>
+<text x="1080.6" y="61.2" text-anchor="end" fill="#FCF8F1"><tspan font-size="23" font-weight="600">Image memory</tspan><tspan font-size="18" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#CECBE4" dx="8">Now</tspan></text>
 </g>
 </svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="196" viewBox="0 0 600 196" role="img" aria-label="Khang Tran, computer vision and AI engineering">
+<rect width="600" height="196" rx="14" fill="#19182b"/>
+<path d="M365 160 Q445 145 461 91 T562 35" stroke="#ffdb91" fill="none" stroke-width="3"/>
+<g fill="#fff7e6"><circle cx="365" cy="160" r="5"/><circle cx="461" cy="91" r="6"/><circle cx="562" cy="35" r="9" fill="#ffdb91"/><circle cx="414" cy="61" r="2"/><circle cx="375" cy="30" r="3"/><circle cx="489" cy="169" r="3"/></g>
+<circle cx="535" cy="130" r="25" fill="#c6baff"/><ellipse cx="535" cy="130" rx="42" ry="9" transform="rotate(-25 535 130)" stroke="#ffdb91" stroke-width="3" fill="none"/>
+<g font-family="Arial,sans-serif" font-weight="bold"><text x="24" y="71" font-size="54" fill="#fcf8f1">Khang Tran</text><text x="26" y="121" fill="#c6baff" font-size="31">Computer vision</text><text x="26" y="159" fill="#c6baff" font-size="31">&amp; AI engineering</text></g></svg>
