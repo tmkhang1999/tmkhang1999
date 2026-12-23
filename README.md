@@ -1,11 +1,13 @@
 <a href="https://tmkhang1999.github.io/"><picture><source media="(max-width: 720px)" srcset="assets/compact.svg"><img src="assets/research-orbit.svg" width="100%" alt="Khang Tran · Computer vision research and AI engineering"></picture></a>
 
-I research how visual models behave and build AI systems people can use.
+I like computer vision in all its forms, and I build AI systems that people can check.
 
-- 🔎 **Computer vision:** detection, recognition, OCR, image quality assessment and colour science.
-- ✦ **Generative AI:** image generation, memorisation and what models preserve or lose.
-- 🧭 **AI systems:** reliable multi-agent workflows, RAG and database assistants with checks people can follow.
-- 📏 **Evaluation:** when does an agent system outperform a strong single model, and at what cost?
+- 🔎 **Computer vision:** detection, recognition, OCR, image quality, colour science
+- ✦ **Generative AI:** image generation, memorisation in diffusion models
+- 🧭 **AI systems:** multi-agent workflows, RAG, text-to-SQL
+- 📏 **Evaluation:** does an agent system beat one strong model, and at what cost?
+
+PyTorch · OpenCV · LangGraph · vLLM · Docker
 
 Open to research and ML/AI engineering roles. **Open to relocate.**
 
